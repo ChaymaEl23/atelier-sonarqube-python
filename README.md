@@ -125,19 +125,22 @@ bandit -r app.py -f json -o bandit_report.json
 ## 📸 Captures d'écran - Analyse AVANT Correction
 
 ### 1. Vue d'ensemble - Analyse initiale (Quality Gate Failed)
-(screenshots/01_analyse_initiale_overview.png)
+
+![Analyse initiale overview](screenshots/01_analyse_initiale_overview.png)
 
 
-(screenshots/01_scan_initial_overview.png)
-
+![Scan initial overview](screenshots/01_scan_initial_overview.png)
 
 ---
 
 ### 2. Security Hotspots - Détection des points sensibles
-(screenshots/02_security_hotspots_liste.png)
+
+![Security Hotspots liste](screenshots/02_security_hotspots_liste.png)
 
 
-(screenshots/02_security_hotspots_to_review.png)
+
+![Security Hotspots to review](screenshots/02_security_hotspots_to_review.png)
+
 
 
 ---
@@ -145,34 +148,43 @@ bandit -r app.py -f json -o bandit_report.json
 ### 3. Détails des Security Hotspots
 
 #### 3.1 Hotspot MD5 - Algorithme de hashing faible
-(screenshots/03_hotspot_md5_detail.png)
+
+![Hotspot MD5 detail](screenshots/03_hotspot_md5_detail.png)
+
 
 
 #### 3.2 Hotspot CSRF - Cross-Site Request Forgery
-(screenshots/03b_csrf_what_is_risk.png)
+
+![CSRF what is risk](screenshots/03b_csrf_what_is_risk.png)
 
 
-(screenshots/03c_csrf_how_to_fix.png)
+
+![CSRF how to fix](screenshots/03c_csrf_how_to_fix.png)
+
 
 
 #### 3.3 Hotspot Shell Injection - Command Injection
-(screenshots/04_hotspot_shell_injection_detail.png)
+
+![Shell injection detail](screenshots/04_hotspot_shell_injection_detail.png)
 
 
 ---
 
 ### 4. Onglet Issues - Analyse des problèmes
 
-(screenshots/04_issues_aucun_probleme.png)
+![Issues aucun problème](screenshots/04_issues_aucun_probleme.png)
 
 
-(screenshots/06_issues_maintainability.png)
+
+![Issues maintainability](screenshots/06_issues_maintainability.png)
+
 
 
 ---
 
 ### 5. Autres Security Hotspots détectés
-(screenshots/05_hotspot_others_detail.png)
+
+![Hotspot others detail](screenshots/05_hotspot_others_detail.png)
 
 
 ---
@@ -180,10 +192,8 @@ bandit -r app.py -f json -o bandit_report.json
 ## 📸 Captures d'écran - Analyse avec Bandit
 
 ### 6. Analyse Bandit - Résultats détaillés
-(screenshots/06_bandit_analyse_terminal.png)
 
-
----
+![Bandit analyse terminal](screenshots/06_bandit_analyse_terminal.png)
 
 ## 🎓 Conclusion
 
