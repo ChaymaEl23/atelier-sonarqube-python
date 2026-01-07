@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.db
+users.db
+
+# SonarQube
+.scannerwork/
+sonar_lock
+
+# Environnement virtuel
+venv/
+env/
+
+# Rapports
+bandit_report.html
